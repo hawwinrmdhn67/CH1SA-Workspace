@@ -37,7 +37,7 @@ services:
       GIN_MODE: ${GIN_MODE:-release}
       DATABASE_URL: postgres://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@127.0.0.1:5432/${POSTGRES_DB:-chisa}?sslmode=disable
       JWT_SECRET: ${JWT_SECRET:-chisa_local_development_secret_key_32chars}
-      NINEROUTER_API_KEY: ${NINEROUTER_API_KEY:?NineRouter API Key is required}
+      NINEROUTER_API_KEY: ${NINEROUTER_API_KEY:?NineRout               er API Key is required}
       NINEROUTER_BASE_URL: ${NINEROUTER_BASE_URL:-http://127.0.0.1:20128/v1}
       NINEROUTER_MODEL: ${NINEROUTER_MODEL:-my-combo}
       CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000,http://127.0.0.1:3000}
